@@ -31,50 +31,33 @@ export default function LandingPage() {
       <NavbarLayoutFloatingOverlay
       navItems={[
         {
-          name: "Home",
-          id: "hero",
-        },
+          name: "Home",          id: "hero"},
         {
-          name: "About",
-          id: "about",
-        },
+          name: "About",          id: "about"},
         {
-          name: "Services",
-          id: "features",
-        },
+          name: "Services",          id: "features"},
         {
-          name: "Team",
-          id: "team",
-        },
+          name: "Team",          id: "team"},
         {
-          name: "Contact",
-          id: "contact",
-        },
+          name: "Contact",          id: "contact"},
       ]}
-      brandName="LUXUS"
+      brandName="LUXUS BARBERSHOP - Traunreut"
     />
   </div>
 
   <div id="hero" data-section="hero">
       <HeroSplitKpi
       background={{
-        variant: "radial-gradient",
-      }}
-      title="Mastering the Art of Grooming"
+        variant: "radial-gradient"}}
+      title="Mastering the Art of Grooming at LUXUS BARBERSHOP - Traunreut"
       description="Experience the pinnacle of traditional barbering and modern grooming at Luxus Barbershop in Traunreut. We combine precision, style, and relaxation in every cut."
       kpis={[
         {
-          value: "10+",
-          label: "Years Experience",
-        },
+          value: "10+",          label: "Years Experience"},
         {
-          value: "5000+",
-          label: "Happy Clients",
-        },
+          value: "5000+",          label: "Happy Clients"},
         {
-          value: "100%",
-          label: "Customer Satisfaction",
-        },
+          value: "100%",          label: "Customer Satisfaction"},
       ]}
       enableKpiAnimation={true}
       imageSrc="http://img.b2bpic.net/free-photo/close-up-details-hairdresser-salon_23-2149205860.jpg"
@@ -82,48 +65,28 @@ export default function LandingPage() {
       mediaAnimation="slide-up"
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/barber-shop-retro-vintage-style_1150-17931.jpg",
-          alt: "barber shop retro vintage style",
-        },
+          src: "http://img.b2bpic.net/free-photo/barber-shop-retro-vintage-style_1150-17931.jpg",          alt: "barber shop retro vintage style"},
         {
-          src: "http://img.b2bpic.net/free-photo/professional-barber-shop-chairs-close-up_23-2148353478.jpg",
-          alt: "Professional barber shop chairs close-up",
-        },
+          src: "http://img.b2bpic.net/free-photo/professional-barber-shop-chairs-close-up_23-2148353478.jpg",          alt: "Professional barber shop chairs close-up"},
         {
-          src: "http://img.b2bpic.net/free-photo/barber-shop-interior_1163-2009.jpg",
-          alt: "Barber shop interior",
-        },
+          src: "http://img.b2bpic.net/free-photo/barber-shop-interior_1163-2009.jpg",          alt: "Barber shop interior"},
         {
-          src: "http://img.b2bpic.net/free-photo/barber-tools-wooden-background-table_627829-6236.jpg",
-          alt: "Barber tools on wooden background table",
-        },
+          src: "http://img.b2bpic.net/free-photo/barber-tools-wooden-background-table_627829-6236.jpg",          alt: "Barber tools on wooden background table"},
         {
-          src: "http://img.b2bpic.net/free-photo/close-up-details-hairdresser-salon_23-2149205860.jpg",
-          alt: "luxury barber shop interior professional",
-        },
+          src: "http://img.b2bpic.net/free-photo/close-up-details-hairdresser-salon_23-2149205860.jpg",          alt: "luxury barber shop interior professional"},
       ]}
       avatarText="Join 5000+ satisfied gentlemen"
       marqueeItems={[
         {
-          type: "text",
-          text: "Classic Cuts",
-        },
+          type: "text",          text: "Classic Cuts"},
         {
-          type: "text",
-          text: "Precision Fades",
-        },
+          type: "text",          text: "Precision Fades"},
         {
-          type: "text",
-          text: "Hot Towel Shaves",
-        },
+          type: "text",          text: "Hot Towel Shaves"},
         {
-          type: "text",
-          text: "Premium Grooming",
-        },
+          type: "text",          text: "Premium Grooming"},
         {
-          type: "text",
-          text: "Expert Styling",
-        },
+          type: "text",          text: "Expert Styling"},
       ]}
     />
   </div>
@@ -133,20 +96,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       heading={[
         {
-          type: "text",
-          content: "Our Philosophy of Precision",
-        },
+          type: "text",          content: "Our Philosophy at LUXUS BARBERSHOP - Traunreut"},
         {
-          type: "image",
-          src: "http://img.b2bpic.net/free-photo/silver-machine-haircut_140725-8078.jpg",
-          alt: "Precision Grooming",
-        },
+          type: "image",          src: "http://img.b2bpic.net/free-photo/silver-machine-haircut_140725-8078.jpg",          alt: "Precision Grooming"},
       ]}
       buttons={[
         {
-          text: "Book an Appointment",
-          href: "#contact",
-        },
+          text: "Book an Appointment",          href: "#contact"},
       ]}
     />
   </div>
@@ -158,34 +114,19 @@ export default function LandingPage() {
       useInvertedBackground={false}
       features={[
         {
-          id: "f1",
-          title: "Traditional Shave",
-          descriptions: [
-            "Hot towel treatments",
-            "Straight razor precision",
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/sideways-customer-with-eyes-closed_23-2148256865.jpg",
-        },
+          id: "f1",          title: "Traditional Shave",          descriptions: [
+            "Hot towel treatments",            "Straight razor precision"],
+          imageSrc: "http://img.b2bpic.net/free-photo/sideways-customer-with-eyes-closed_23-2148256865.jpg"},
         {
-          id: "f2",
-          title: "Precision Cuts",
-          descriptions: [
-            "Modern styles",
-            "Classic gentleman fades",
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/master-hairdresser-prepares-face-shaving-barber-shop_613910-4252.jpg",
-        },
+          id: "f2",          title: "Precision Cuts",          descriptions: [
+            "Modern styles",            "Classic gentleman fades"],
+          imageSrc: "http://img.b2bpic.net/free-photo/master-hairdresser-prepares-face-shaving-barber-shop_613910-4252.jpg"},
         {
-          id: "f3",
-          title: "Face & Skin Care",
-          descriptions: [
-            "Deep facial cleanses",
-            "Skincare consultations",
-          ],
-          imageSrc: "http://img.b2bpic.net/free-photo/relaxed-man-having-thai-herbal-head-massage-wellness-center_637285-1715.jpg",
-        },
+          id: "f3",          title: "Face & Skin Care",          descriptions: [
+            "Deep facial cleanses",            "Skincare consultations"],
+          imageSrc: "http://img.b2bpic.net/free-photo/relaxed-man-having-thai-herbal-head-massage-wellness-center_637285-1715.jpg"},
       ]}
-      title="Tailored Services"
+      title="Tailored Services at LUXUS BARBERSHOP - Traunreut"
       description="Premium treatments for the modern man, ensuring you walk out looking your absolute best."
     />
   </div>
@@ -198,25 +139,13 @@ export default function LandingPage() {
       useInvertedBackground={false}
       members={[
         {
-          id: "t1",
-          name: "Marcus",
-          role: "Head Master",
-          imageSrc: "http://img.b2bpic.net/free-photo/portrait-male-hairdresser-with-razor_23-2147839800.jpg",
-        },
+          id: "t1",          name: "Marcus",          role: "Head Master",          imageSrc: "http://img.b2bpic.net/free-photo/portrait-male-hairdresser-with-razor_23-2147839800.jpg"},
         {
-          id: "t2",
-          name: "Leo",
-          role: "Stylist",
-          imageSrc: "http://img.b2bpic.net/free-photo/professional-barber-man-apron-holding-shaving-brush-looking-it-being-confused_141793-37178.jpg",
-        },
+          id: "t2",          name: "Leo",          role: "Stylist",          imageSrc: "http://img.b2bpic.net/free-photo/professional-barber-man-apron-holding-shaving-brush-looking-it-being-confused_141793-37178.jpg"},
         {
-          id: "t3",
-          name: "Stefan",
-          role: "Grooming Expert",
-          imageSrc: "http://img.b2bpic.net/free-photo/young-girl-black-shirt-hanged-toy-camera-from-her-neck_114579-24475.jpg",
-        },
+          id: "t3",          name: "Stefan",          role: "Grooming Expert",          imageSrc: "http://img.b2bpic.net/free-photo/young-girl-black-shirt-hanged-toy-camera-from-her-neck_114579-24475.jpg"},
       ]}
-      title="Meet Your Masters"
+      title="Meet Your Masters at LUXUS BARBERSHOP"
       description="Our team of seasoned professionals dedicated to perfection."
     />
   </div>
@@ -224,30 +153,20 @@ export default function LandingPage() {
   <div id="testimonials" data-section="testimonials">
       <TestimonialCardFifteen
       useInvertedBackground={false}
-      testimonial="The best grooming experience in Traunreut. Consistent, sharp, and truly premium service."
+      testimonial="The best grooming experience in Traunreut. Consistent, sharp, and truly premium service at LUXUS BARBERSHOP."
       rating={5}
       author="Mark S."
       avatars={[
         {
-          src: "http://img.b2bpic.net/free-photo/latino-hair-salon-owner-preparing-clients_23-2150286016.jpg",
-          alt: "Client 1",
-        },
+          src: "http://img.b2bpic.net/free-photo/latino-hair-salon-owner-preparing-clients_23-2150286016.jpg",          alt: "Client 1"},
         {
-          src: "http://img.b2bpic.net/free-photo/sensitive-man-posing-studio-side-view_23-2149518229.jpg",
-          alt: "Client 2",
-        },
+          src: "http://img.b2bpic.net/free-photo/sensitive-man-posing-studio-side-view_23-2149518229.jpg",          alt: "Client 2"},
         {
-          src: "http://img.b2bpic.net/free-photo/young-successful-businessman-posing-with-hand-chin_176420-1147.jpg",
-          alt: "Client 3",
-        },
+          src: "http://img.b2bpic.net/free-photo/young-successful-businessman-posing-with-hand-chin_176420-1147.jpg",          alt: "Client 3"},
         {
-          src: "http://img.b2bpic.net/free-photo/close-up-serious-groom_1153-295.jpg",
-          alt: "Client 4",
-        },
+          src: "http://img.b2bpic.net/free-photo/close-up-serious-groom_1153-295.jpg",          alt: "Client 4"},
         {
-          src: "http://img.b2bpic.net/free-photo/stylish-hairdresser-styling-hair-man_23-2147778738.jpg",
-          alt: "Client 5",
-        },
+          src: "http://img.b2bpic.net/free-photo/stylish-hairdresser-styling-hair-man_23-2147778738.jpg",          alt: "Client 5"},
       ]}
       ratingAnimation="slide-up"
       avatarsAnimation="slide-up"
@@ -260,24 +179,15 @@ export default function LandingPage() {
       useInvertedBackground={false}
       faqs={[
         {
-          id: "q1",
-          title: "Do I need to book in advance?",
-          content: "We highly recommend booking to secure your preferred time slot.",
-        },
+          id: "q1",          title: "Do I need to book in advance?",          content: "We highly recommend booking to secure your preferred time slot."},
         {
-          id: "q2",
-          title: "What products do you use?",
-          content: "We only use premium, salon-grade grooming products for every service.",
-        },
+          id: "q2",          title: "What products do you use?",          content: "We only use premium, salon-grade grooming products for every service."},
         {
-          id: "q3",
-          title: "Where are you located?",
-          content: "We are located centrally in Traunreut.",
-        },
+          id: "q3",          title: "Where are you located?",          content: "We are located centrally in Traunreut."},
       ]}
       imageSrc="http://img.b2bpic.net/free-photo/barber-equipment-working-surface-by-mirror-barbershop_627829-8282.jpg"
       mediaAnimation="slide-up"
-      title="Your Grooming Questions"
+      title="Your Grooming Questions at LUXUS BARBERSHOP"
       description="Common inquiries about our booking and service process."
       faqsAnimation="slide-up"
     />
@@ -287,46 +197,33 @@ export default function LandingPage() {
       <ContactText
       useInvertedBackground={false}
       background={{
-        variant: "rotated-rays-static",
-      }}
-      text="Ready to redefine your style? Visit Luxus Barbershop in Traunreut today."
+        variant: "rotated-rays-static"}}
+      text="Ready to redefine your style? Visit LUXUS BARBERSHOP - Traunreut today."
       buttons={[
         {
-          text: "Contact Us",
-          href: "mailto:info@luxusbarbershop.de",
-        },
+          text: "Contact Us",          href: "mailto:info@luxusbarbershop.de"},
       ]}
     />
   </div>
 
   <div id="footer" data-section="footer">
       <FooterBaseCard
-      logoText="LUXUS BARBERSHOP"
+      logoText="LUXUS BARBERSHOP - Traunreut"
       columns={[
         {
-          title: "Menu",
-          items: [
+          title: "Menu",          items: [
             {
-              label: "Services",
-              href: "#features",
-            },
+              label: "Services",              href: "#features"},
             {
-              label: "About",
-              href: "#about",
-            },
+              label: "About",              href: "#about"},
           ],
         },
         {
-          title: "Connect",
-          items: [
+          title: "Connect",          items: [
             {
-              label: "Instagram",
-              href: "#",
-            },
+              label: "Instagram",              href: "#"},
             {
-              label: "Facebook",
-              href: "#",
-            },
+              label: "Facebook",              href: "#"},
           ],
         },
       ]}
